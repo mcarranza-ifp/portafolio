@@ -1,0 +1,160 @@
+
+body {
+    background-color: black;
+    text-align: center; 
+    font-family: "Bai Jamjuree", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+.cap, .cos, .peu {
+    width: 960px;
+    margin:auto;
+    overflow: hidden;
+}
+
+.cap {
+    height: 300%;
+    margin: auto;
+    background: thistle;
+}
+
+h1 {
+    background-color: #3300ff;
+    color: whitesmoke;
+    padding: 20px 20px 10px 20px;
+    font-size: 60px;
+    font-weight: 800;
+    font-style: oblique;
+    text-transform: uppercase;
+}
+
+h2 {
+    background-color: #3300ff;
+    font-synthesis-small-caps: auto;
+    font-size: 16px;
+    font-weight: 200;
+    letter-spacing: 10%;
+    color: whitesmoke;
+    text-transform: uppercase;
+    padding: 10px 20px 20px 5px;
+    /* Como puedo hacer para que el h2 se oculte cuando se vaya deslizando la pagina?*/
+}
+
+menu {
+    background-color: #ffffff;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='4' viewBox='0 0 4 4'%3E%3Cpath fill='%233300ff' fill-opacity='0.2' d='M1 3h1v1H1V3zm2-2h1v1H3V1z'%3E%3C/path%3E%3C/svg%3E");
+    color: #3300ff;
+    font-size: 18px;
+    font-weight: 600;
+    padding: 10px 20px 10px 20px;
+    letter-spacing: 20%;
+}
+
+.cos {
+    background: gainsboro;
+}
+
+nav {
+    height: 400px;
+    width: 20%;
+    padding: 30px;
+    text-align: left;
+    font-size: 16px;
+    font-weight: 500;
+    float: left;
+}
+
+a {
+    margin: 50px;
+    display: block;
+    color: #3300ff;
+}
+
+a:hover {
+    background-color: #3300ff;
+    color: azure;
+    margin: 20px;
+}
+
+main {
+    height: 630px;
+    width: 55%;
+    float: left;
+    overflow: hidden;
+    overflow-y: scroll;
+}
+
+aside {
+    
+    height: 400px;
+    width: 25%;
+    float: left;
+}
+
+
+img {
+    width: 100%;
+    height: 300px;
+    background: gray;
+}
+
+h3 {
+    font-size: 40px;
+    font-weight: 700;
+    padding: 3px;
+}
+
+p{
+    text-align: justify;
+}
+
+article {
+    margin-bottom: 48px;
+}
+
+li {
+    list-style-type: none;
+    padding: 20px;
+}
+
+a {
+    margin: 10px auto;
+    text-decoration: none;
+}
+
+.imatge {
+    width: 510px;
+    height: 380px;
+    background:red;
+    background-size: cover;
+}
+
+.i01 {
+     background-image: url(../img/colores\ 3.jpg);
+}
+
+.i02{
+   background-image: url(../img/lampara.jpg);
+}
+
+.i03 {
+    background-image: url(../img/libros.jpg);
+}
+
+.i04 {
+    background-image: url(../img/ikea.jpg);
+    background-position: center;
+}
+
+.i05 {
+    background-image: url(../img/perro.jpg);
+}
+
+.i06 {
+    background-image: url(../img/accesorios\ 2.jpg);
+}
+
+.i07 {
+    background-image: url(../img/roba.jpg);
+}

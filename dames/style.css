@@ -1,0 +1,135 @@
+.taulell {
+    width: 800px;
+    height: 800px;
+    background-color: ivory;
+    margin:auto;
+    border: solid 10px maroon;
+}
+
+
+.filera {
+    height: 100px;
+    background: red;
+      font-size: 0;
+}
+
+/*
+De no ser pel font-size, les caselles hi estarien separades
+I el display: inline-block, permet que les caselles es juntin al costat de l'altra?
+*/
+
+.casella {
+    height: 100px;
+    width: 100px;
+    background-color: black;
+    display: inline-block;
+}
+
+
+.filera:nth-child(odd) .casella:nth-child(odd) {
+    background: white;
+}
+
+.filera:nth-child(even) .casella:nth-child(even) {
+    background: white;
+}
+
+/* 
+És el mateix que aquest codi, la coma "," en codi significa "o"
+
+.filera:nth-child(odd) .casella:nth-child(odd), .filera:nth-child(even) .casella:nth-child(even) {
+    background: white;
+}
+*/
+
+
+.fitxa {
+    width: 80px;
+    height: 80px;
+    background: violet;
+    border-radius: 50%;
+    margin: 10px 10px;
+    box-shadow: 2px 2px 8px lightslategray, inset -5px -5px 12px palegoldenrod;
+   
+}
+
+
+.filera:nth-child(odd) .casella:nth-child(even) .fitxa {
+    background: skyblue;
+}
+
+.filera:nth-child(even) .casella:nth-child(odd) .fitxa {
+    background: palegreen;
+}
+
+/*
+.filera:nth-child(1) .fitxa, .filera:nth-child(2) .fitxa {
+    background: orange;
+}
+*/
+
+
+.filera:nth-child(n+7) .fitxa {
+    background: blueviolet;
+}
+
+.filera:nth-child(2) .casella:nth-child(1) .fitxa {
+    background: palegoldenrod;
+    box-shadow: inset -7px -7px 15px orange;
+}
+
+
+
+.filera:nth-child(1) .casella:nth-child(n) .fitxa:hover {
+    background: turquoise;
+    box-shadow: inset -7px -7px 15px orange;
+    position: relative;
+    top: 200px;
+}
+
+.filera:nth-child(2) .casella:nth-child(n) .fitxa:hover {
+    background: turquoise;
+    box-shadow: inset -7px -7px 15px orange;
+    position: relative;
+    top: 200px;
+}
+
+.filera:nth-child(7) .casella:nth-child(n) .fitxa:hover {
+    background: turquoise;
+    box-shadow: inset -7px -7px 15px orange;
+    position: relative;
+    top: -200px;
+}
+
+.filera:nth-child(8) .casella:nth-child(n) .fitxa:hover {
+    background: turquoise;
+    box-shadow: inset -7px -7px 15px orange;
+    position: relative;
+    top: -200px;
+}
+
+/*
+Un altra manera de fer que les fitxes es moguin es amb aquest codi:
+
+.filera:nth-child(n) .fitxa:hover,  {
+    background: turquoise;
+    box-shadow: inset -7px -7px 15px orange;
+    position: relative;
+    top: 200px;
+}
+
+.filera:nth-child(7) .casella:nth-child(n) .fitxa:hover {
+    background: turquoise;
+    box-shadow: inset -7px -7px 15px orange;
+    position: relative;
+    top: -200px;
+}
+
+.filera:nth-child(8) .casella:nth-child(n) .fitxa:hover {
+    background: turquoise;
+    box-shadow: inset -7px -7px 15px orange;
+    position: relative;
+    top: -200px;
+}
+
+*/

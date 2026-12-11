@@ -1,0 +1,87 @@
+<html>
+    <head>
+        <title>
+            Horari
+        </title>
+        <style>
+            selector {propietat: valor;}
+
+            body { background:beige;
+                font-family: Arial, Helvetica, sans-serif;}
+            
+            tr { height: 30px;}
+
+            td { background: rgb(223, 224, 222);
+                text-align: center;}
+            
+            td:hover {background: white;}
+            
+            th { background: lightgrey;
+                color: rgb(78, 2, 2);
+                width: 150px;}
+            
+            th:hover {background:purple}
+            
+            table { border: 1px black solid;
+                margin: auto;}
+
+            .web { background:lightblue;}
+            .digi { background: lightgoldenrodyellow;}
+            .ani { background: lightgreen;}
+            .market { background: lightpink;}
+            .edit { background: lightsalmon;}
+            .ipo { background: lightskyblue;}
+            .tut { background: violet;}
+
+        </style>
+    </head>
+    <body>
+        <table>
+                <th></td>
+                <th>Dilluns</td>
+                <th>Dimarts</td>
+                <th>Dimecres</td>
+                <th>Dijous</td>
+                <th>Divendres</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td class="digi">Digitalització</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td class="ani" rowspan="2">Animació</td>
+            </tr>
+            <tr>
+                <td>17:00-18:00</td>
+                <td class="market" rowspan="2"> Marketing</td>
+                <td class="market">Marketing</td>
+                <td class="ani" >Animació</td>
+                <td class="edit">Editorial</td>
+            </tr>
+            <tr>
+                <td>17:00-18:00</td>
+                <td class="ani" >Animació</td>
+                <td class="web">Web</td>
+                <td class="tut">Tutoria</td>
+                <td class="web">Web</td>
+            </tr>
+            <tr>
+                <td>18:00-18:30</td>
+                <td class="pati" colspan="5">Pati</td>
+            </tr>
+            <tr>
+                <td>18:30-19:30</td>
+                <td class="web" rowspan="2">Web</td>
+                <td class="ipo" rowspan="2">IPO</td>
+                <td class="web" rowspan="2">Web</td>
+                <td class="edit" rowspan="2">Editorial</td>
+                <td class="web" rowspan="2">Web</td>
+            </tr>
+            <tr>
+                <td>19:30-20:30</td>
+            </tr>
+        </table>
+
+    </body>
+</html>

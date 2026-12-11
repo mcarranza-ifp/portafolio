@@ -1,0 +1,41 @@
+h1,p,div {
+    width: 800px;
+    background: rgb(228, 69, 130);
+    margin: 10px auto;
+    text-align: justify;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+img {
+    width: 128px;
+    height: 128px;
+}
+
+.penguin {
+    float: left;
+    clear:left;
+}
+
+.left {
+    width:128px; 
+    height:auto;
+    float: left;
+    padding: 15px;
+}
+
+.right {
+    width:128px; 
+    height:auto;
+    float: right;
+    padding: 15px;
+   } 
+
+.columna {
+    width: 48%;
+}
+
+.h1 {
+    clear: left;
+    clear: right;
+    clear: both;
+}

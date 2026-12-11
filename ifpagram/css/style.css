@@ -1,0 +1,376 @@
+body {
+    font-family: "Noto Sans", sans-serif;
+    text-align: center;
+    margin: 0;
+}
+
+.cap {
+	width: 1660px; 
+    height: 28px;
+    margin: auto;
+    padding: 20px;
+}
+
+.logo { 
+    width: 160px;
+    height: 28px;
+    float: left;
+    background-image: url(../img/logo/logo.jpg);
+    background-size: 105%;
+    background-position: -2px 0;
+}
+
+.principal {
+    height: 28px;
+    width: 200px;
+    font-size: 0;
+    margin: auto;
+    float: left;
+    margin: 0 550px;
+}
+.principal li {
+    height: 26px;
+    width: 26px;
+    margin: 1px 11px;
+    list-style: none;
+    display: inline-block;
+}
+.home {
+    background-image: url(../img/icons.jpg);
+    background-size: cover;
+    background-position: 1px;
+}
+.search {
+    background-image: url(../img/icons.jpg);
+    background-size: cover;
+    background-position: -60px;
+}
+.reels {
+    background-image: url(../img/icons.jpg);
+    background-size: cover;
+    background-position: -120px;
+}
+.activity {
+    background-image: url(../img/icons.jpg);
+    background-size: cover;
+    background-position: -180px;
+}
+
+.granperfil {
+    width: 160px;
+    height: 28px;
+    float: left;
+}
+
+.message {
+    width: 26px;
+    height: 26px;
+    background-image: url(../img/perfil/perfil.jpg);
+    background-color: #f9ce34;
+    background-size: 310%;
+    background-position: 0 -2px;
+    float: left;
+    margin: 1px 10px 1px 90px;
+}
+
+.perfil {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background-image: url(../img/FotografiesLlistats/05mafer.jpg);
+    background-size: 80%;
+    background-position: 4px 0;    
+    float: right;
+    margin-right: 0px;
+}
+
+
+
+.stories {
+    height: 105px;
+    padding: 35px;
+}
+
+.entrades {
+    width: 1710px;
+	height: 1948px;
+    margin: auto;
+}
+
+.foto {
+    width: 83px;
+    height: 83px;
+    border-radius: 50%;
+    background-size: 90%;
+    position: relative;
+}
+
+.foto:before {
+    content: "";
+    display:block;
+    width: 89px;
+    height: 89px;
+    border-radius: 50%;
+    background-color: white;
+    
+    position: absolute;
+    top: -3px;
+    left: -3px;
+    z-index: -1;
+}
+
+.foto:after {
+    content: "";
+    display:block;
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    background: linear-gradient(35deg, #f9ce34,  #ee2a7b,  #6228d7);
+    opacity: 50%;
+    position: absolute;
+    top: -6px;
+    left: -6px;
+    z-index: -2;
+}
+
+.nom {
+    width: 83px;
+    height: 24px;
+    text-align: center;
+    line-height: 24px;
+    font-family: "Google Sans";
+    margin: 10px 0;
+}
+
+.people {
+    width: 83px;
+    height: 107px;
+    display: inline-block;
+    margin: 0 18px;
+    opacity: 80%;
+}
+
+.people:hover {
+    opacity: 100%;
+}
+
+.noelia {
+    background-image: url(../img/FotografiesLlistats/21noelia.jpg);
+    background-position: 10px - 10px;
+}
+.cami {
+    background-image: url(../img/FotografiesLlistats/17silvana.jpg);
+    background-size: 88%;
+    background-position: 40px - 20px;
+}
+.mariam {
+    background-image: url(../img/FotografiesLlistats/12mariam.jpg);
+    background-position: 10px - 10px;
+}
+.juanma {
+    background-image: url(../img/FotografiesLlistats/10juanma.jpg);
+    background-position: 0px - 20px;
+}
+.alicia {
+    background-image: url(../img/FotografiesLlistats/11alicia.jpg);
+    background-size: 87%;
+    background-position: 4px -4px;
+}
+.marc {
+    background-image: url(../img/FotografiesLlistats/07marc.jpg);
+}
+.javi {
+    background-image: url(../img/FotografiesLlistats/09javi.jpg);
+    background-size: 97%;
+}
+.mafer {
+    background-image: url(../img/FotografiesLlistats/05mafer.jpg);
+    background-size: 85%;
+    background-position: 10px 0;
+}
+.edu {
+    background-image: url(../img/FotografiesLlistats/14eduardo.jpg);
+    background-size: 85%;
+    background-position: 9px 0px;
+}
+.mel {
+    background-image: url(../img/FotografiesLlistats/15melanie.jpg);
+}
+
+.entrada {
+     width: 536px;
+     height: 624px;
+     margin: 17px;
+     float: left;
+}
+
+.imatge {
+    width: 536px;
+    height: 536px;
+    background-image: url(../img/perro.jpg);
+    background-size: cover;
+}
+
+.info {
+    width: 506px;
+    height: 58px;
+    padding: 15px;
+    text-align: left;
+}
+
+.e01 .imatge {
+ background-image: url(../img/perro/1.jpg);
+}
+.e02 .imatge {
+ background-image: url(../img/perro/2.jpg);
+}
+.e03 .imatge {
+ background-image: url(../img/perro/3.jpg);
+}
+.e04 .imatge {
+ background-image: url(../img/perro/4.jpg);
+}
+.e05 .imatge {
+ background-image: url(../img/perro/5.jpg);
+}
+.e06 .imatge {
+ background-image: url(../img/perro/6.jpg);
+}
+.e07 .imatge {
+ background-image: url(../img/perro/7.jpg);
+}
+.e08 .imatge {
+ background-image: url(../img/perro/8.jpg);
+}
+.e09 .imatge {
+ background-image: url(../img/perro/9.jpg);
+}
+
+.e01 .autor {
+    background-image: url(../img/FotografiesLlistats/04sanae.jpg);
+    background-size: 80%;
+    background-position: 4px 0;
+}
+.e02 .autor {
+    background-image: url(../img/FotografiesLlistats/05mafer.jpg);
+    background-size: 90%;
+}
+.e03 .autor {
+    background-image: url(../img/FotografiesLlistats/16nerea.jpg);
+    background-size: 90%;
+}
+.e04 .autor {
+    background-image: url(../img/FotografiesLlistats/11alicia.jpg);
+    background-size: 87%;
+    background-position: 4px -4px;
+}
+.e05 .autor {
+    background-image: url(../img/FotografiesLlistats/14eduardo.jpg);
+     background-size: 85%;
+    background-position: 9px 0px;
+}
+.e06 .autor {
+    background-image: url(../img/FotografiesLlistats/17silvana.jpg);
+     background-size: 88%;
+    background-position: 40px - 20px;
+}
+.e07 .autor {
+    background-image: url(../img/FotografiesLlistats/09javi.jpg);
+   background-size: 97%;
+}
+.e08 .autor {
+    background-image: url(../img/FotografiesLlistats/07marc.jpg);
+    background-size: 90%;
+}
+.e09 .autor {
+    background-image: url(../img/FotografiesLlistats/15melanie.jpg);
+    background-size: 90%;
+}
+
+.autor {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    float: left;
+}
+.nomautor {
+    height: 28px;
+    margin: 0px 0px 0px 60px;
+    font-size: 14px;
+    line-height: 28px;
+}
+.horapubli {
+    height: 28px;
+    margin: 0px 0px 0px 60px;
+    font-size: 12px;
+    color: lightgrey;
+}
+.esquerra {
+    height: 58px;
+    width: 50%;
+    float:left;
+}
+.dreta {
+    height: 58px;
+    width: 50%;
+    float: left;
+}
+.hamburguesa {
+    float: right;
+    text-align: center;
+    margin: 0 5px 0 0;
+    font-size: 17px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+.likes {
+    height: 24px;
+    width: 24px;
+    background-image: url(../img/cor/cor_17.jpg);
+    background-size: 120%;
+    background-position: -2px 0;
+    float:right;
+    margin: 0 10px 0 0;
+}
+
+
+.hits {
+    width: 100px;
+    height: 18px;
+    float: right;
+    margin: 0 10px 0 0;
+    text-align: right;
+    font-size: 17px;
+}
+
+
+input { 
+    visibility: hidden;
+}
+
+.likes {
+    margin: 32px 0 0 0;
+    width: 16px;
+    height: 16px;
+    background: url(https://i.etsystatic.com/65417060/r/il/72e460/8243409934/il_1588xN.8243409934_j1l2.jpg);
+    position: relative;
+    background-size: 16px 16px;
+}
+.likes label {
+    display:block;
+    width:16px;
+    height:16px;
+    background:yellow;
+    visibility:visible;
+    position:absolute;
+    top:0px;
+    left:0px;
+    cursor:pointer;
+    opacity: 0;
+    background: url(https://upload.wikimedia.org/wikipedia/commons/8/86/A_perfect_SVG_heart.svg);
+    background-size: 16px 16px;
+}
+.likes input:checked+label {
+opacity: 1;
+}
+
