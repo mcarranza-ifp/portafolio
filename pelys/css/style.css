@@ -1,146 +1,88 @@
 body {
-    background-color: #222222;
+    background-color: #222;
     color: white;
     font-family: Arial, Helvetica, sans-serif;
+    margin-top: 70px;
 }
 
-.barra {
-    height: 50px;
+h2 {
+    clear: both;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.fitxa {
+    width: 175px;
+    height: 320px;
+    color: ccc;
+    float: left;
+    margin: 10px;
+}
+.fitxa :hover {
     opacity: 50%;
-    background-color: #1a1a1a;
 }
 
-.logo {
-    width: 50px;
-    height: 50px;
-    margin-left: 20px;
-    float: left;
-    background-image: url("../img/logo.png");
-    background-size: contain;
-    background-repeat: no-repeat;
-    background-position: center;
-}
-
-.atajos {
-    height: 50px;
-}
-    width: 30px;
-    height: 30px;
-    margin-left: 20px;
-    float: left;
-    background-size: contain;
-
-.atajos ul {
-    float: left;
-    line-height: 50px;
-}
-
-.atajos li {
-    display: inline-block;
-    margin-left: 20px;
-}
-
-.atajos a {
-    color: #cccccc;
-    text-decoration: none;
-}
-
-.atajos a:hover {
-    color: white;
-}
-
-.documentals,
-.documentalsvistos,
-.peliculespendents,
-.peliculesvistes,
-.seriesseguint,
-.seriesvistes {
-    height: 400px;
-}
-
-.documentals {
-    height: 710px;
+.fitxa img {
+    border-radius: 5px;
 }
 
 .titol {
-    height: 50px;
-    padding: 20px 20px 0;
-    font-size: 22px;
-    font-weight: bold;
-    line-height: 30px;
-}
-
-.contenidor01,
-.contenidor02,
-.contenidor03,
-.contenidor04,
-.contenidor05,
-.contenidor06 {
-    padding: 20px;
-    overflow: hidden;
-}
-
-.pelicula {
-    width: 175px;
-    height: 300px;
-    margin-right: 20px;
-    margin-bottom: 20px;
-    float: left;
-}
-
-.foto {
-    width: 175px;
-    height: 260px;
-    background-color: #333333;
-    background-size: cover;
-    background-position: center;
-    border-radius: 5px;
-}
-.foto:hover {
-    opacity: 50%;
-}
-
-.nom {
-    height: 30px;
-    padding-left: 4px;
     font-size: 14px;
     font-weight: bold;
-    line-height: 30px;
 }
 
-.any {
-    width: 50px;
-    height: 20px;
-    float: left;
-    padding-left: 4px;
+.any, .tipus {
     font-size: 11px;
-    line-height: 20px;
-}
-
-.tipus {
-    width: 80px;
-    height: 20px;
     float: left;
-    font-size: 11px;
-    line-height: 20px;
-    margin-left: 2px;
+    width: 50%;
+    line-height: 16px;
 }
 
-.p01 .foto {background-image: url("../img/1982Koyaanisqatsi.jpg"); }
-.p02 .foto { background-image: url("../img/2004YTuQueSabes.jpg"); }
-.p03 .foto { background-image: url("../img/2005Earthlings.jpg"); }
-.p04 .foto { background-image: url("../img/2007Helvetica.jpg"); }
-.p05 .foto { background-image: url("../img/2007Sicko.jpg"); }
-.p06 .foto { background-image: url("../img/2008Zeitgeist2.jpg"); }
-.p07 .foto { background-image: url("../img/2009ArtAndCopy.jpg"); }
-.p08 .foto { background-image: url("../img/2009TheCove.jpg"); }
-.p09 .foto { background-image: url("../img/2009RipARemixManifesto.jpg"); }
-.p10 .foto { background-image: url("../img/2010InsideJob.jpg"); }
-.p11 .foto { background-image: url("../img/2010ComprarTirarComprar.jpg"); }
-.p12 .foto { background-image: url("../img/2010WasteLand.jpg"); }
-.p13 .foto { background-image: url("../img/2011LaDoctrinaDeShock.jpg"); }
-.p14 .foto { background-image: url("../img/2012SearchingForSugarMan.jpg"); }
-.p15 .foto { background-image: url("../img/2012TheActOfKilling.jpg"); }
-.p16 .foto { background-image: url("../img/2013ElEspirituDel45.jpg"); }
-.p17 .foto { background-image: url("../img/XXXXserie.jpg"); }
-.p18 .foto { background-image: url("../img/XXXXpeli.jpg"); }
+.vistos img {
+    filter: grayscale(100%);
+}
+
+
+
+.barra  {
+    width: 100%;
+    height: 50px;
+    background-color: orange;
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 5;
+    background: url(../img/quasinegre.png);
+}
+
+.seccions {
+    width: 300px;
+    display: inline-block;
+}
+
+.social {
+    width: 300px;
+    display: inline-block;
+    float: right;
+}
+
+li {
+    float: left;
+    margin: 10px;
+    list-style-type: none;
+}
+
+a:link {
+    color: white;
+}
+
+a:hover {
+    color: white;
+}
+a:active {
+    color: white;
+}
+
+a:visited {
+    color: white;
+}
